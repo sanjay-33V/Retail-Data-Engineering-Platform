@@ -1,0 +1,18 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Airflow local files
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/logs/
+airflow/*.json.generated
+
+# Spark temporary files
+*.crc
+_SUCCESS
+
+# Credentials
+.env
+*.env
